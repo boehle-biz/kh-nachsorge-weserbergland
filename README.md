@@ -70,6 +70,7 @@ Bestehende A-/AAAA-Einträge für `@` (Parkseite des Anbieters) vorher löschen.
 |---|---|
 | `index.html` | Seite für Patienten und Angehörige |
 | `nach-dem-krankenhaus.html` | Ratgeber „Nach dem Krankenhaus – was jetzt?“ mit Checkliste (Suchmaschinen-Seite) |
+| `sprachen.html` | Kurzinfo auf Englisch, Polnisch, Russisch, Ukrainisch, Türkisch, Arabisch |
 | `entlassmanagement.html` | Seite für Entlassmanagement/Sozialdienste der Krankenhäuser mit Ampel |
 | `assets/ampel.js` | liest die Ampel aus dem Reha-Repository (nicht ändern) |
 | `assets/chatbot.js` | Info-Assistent, Texte im Abschnitt „Wissensbasis“ |

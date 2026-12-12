@@ -11,6 +11,8 @@
 - Grundpflege
 - Behandlungspflege auf ärztliche Verordnung (u. a. Medikamente, Spritzen inkl. Thrombosespritzen, Infusionen, Verbände, Wundversorgung, Drainagen, Port, PEG, Katheter, Tracheostoma, Kompressionstherapie, Blutzucker/Insulin)
 - Spezialversorgung: LVAD (Driveline-Versorgung), Pleurx-Drainage, Heimdialyse, parenterale Ernährung, PICC-Line/ZVK-Pflege, enterale Ernährung mit Pumpe, Schmerzpumpen, Parkinson-Pumpen (Apomorphin/Duodopa), Stomaversorgung, suprapubischer Katheter, Nephrostomie, Vakuumtherapie (VAC), Insulinpumpe/CGM, Sauerstoff/Inhalation, ambulante Heimbeatmung
+- Rund um die Entlassung: Blutentnahme auf ärztliche Anordnung, Gerinnungskontrolle (INR), MRSA-/MRE-Sanierung, Medikamentenmanagement, Begleitung bei Delir und Demenz, Anleitung von Angehörigen
+- Entlastungsbetrag (§ 45b SGB XI, bis zu 131 € monatlich ab Pflegegrad 1) für Hauswirtschaft und Betreuung
 - Kompressionsstrümpfe, Inkontinenz- und Pflegehilfsmittel über das Schwesterunternehmen Wundversorgung Weserbergland
 - Hauswirtschaft
 - Betreuung
@@ -49,5 +51,6 @@ Albaxen, Allersheim, Amelungsborn, Arholzen, Bevern, Bodenwerder, Braak, Breiten
 - [Für Patienten und Angehörige](https://kh-nachsorge-weserbergland.de/): Angebot, Ablauf, Kosten, Orte, Fragen
 - [Ratgeber „Nach dem Krankenhaus – was jetzt?“](https://kh-nachsorge-weserbergland.de/nach-dem-krankenhaus.html): Checkliste zur Entlassung, erste Tage zu Hause, Leistungsansprüche
 - [Für Entlassmanagement und Sozialdienste](https://kh-nachsorge-weserbergland.de/entlassmanagement.html): Kapazitäts-Ampel, Anmeldung, Unterlagen
+- [Informationen in mehreren Sprachen](https://kh-nachsorge-weserbergland.de/sprachen.html): English, Polski, Русский, Українська, Türkçe, العربية
 - [Anmeldebogen (PDF)](https://kh-nachsorge-weserbergland.de/downloads/anmeldebogen.pdf)
 - [Schwesterangebot Reha-Nachsorge „Gut zurück nach Hause“](https://reha-nachsorge-weserbergland.de/)
